@@ -1,0 +1,8 @@
+{
+  "scope": "纯 K 不可伸长多段绳索约束求解器，计算最大展长与松弛/张紧状态并将超拉末端夹紧回绳索总长边界。",
+  "domain": "段数(0..5)、段长与目标端点距共 24 组绳索约束验证。",
+  "mutant": [
+    "    let clamped = if req.target_dist > max_len { max_len } else { req.target_dist };",
+    "    let clamped = req.target_dist;"
+  ]
+}
