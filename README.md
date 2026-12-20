@@ -1,6 +1,6 @@
 # k-sim-rope
 
-K1515 · 绳索约束 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1515 · 绳索约束 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 不可伸长多段绳索约束求解器，计算最大展长与松弛/张紧状态并将超拉末端夹紧回绳索总长边界。
 
@@ -11,7 +11,7 @@ K1515 · 绳索约束 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import sim_rope;`：
 
 ```sh
-k add kense-labs/k-sim-rope --version "^0.1.0"
+k add kense-labs/k-sim-rope --version "^0.1.1"
 k lock
 k audit
 ```
