@@ -1,4 +1,4 @@
-namespace core;
+namespace sim_rope_core;
 
 import std;
 

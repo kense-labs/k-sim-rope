@@ -1,7 +1,7 @@
 namespace sim_rope;
 
 import std;
-import .internal.core;
+import .internal.sim_rope_core;
 
 struct RopeSpec {
     segments:    i64 = 4,
@@ -31,7 +31,7 @@ fn solve_rope(req: RopeSpec&) -> RopeState {
     if req.target_dist < 0 {
         return RopeState { ok: false, rc: 2, .. };
     }
-    let max_len = core::rope_max_len(req.segments, req.seg_len);
+    let max_len = sim_rope_core::rope_max_len(req.segments, req.seg_len);
     let clamped = if req.target_dist > max_len { max_len } else { req.target_dist };
     return RopeState { ok: true, rc: 0, max_len: max_len, clamped_dist: clamped, taut: req.target_dist >= max_len };
 }
