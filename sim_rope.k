@@ -17,14 +17,14 @@ struct RopeState {
     taut:         bool = false,
 }
 
-fn rope_diagnostic(rc: i64) -> const u8[:] {
+inline fn rope_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_rope_geometry"; }
     if rc == 2 { return "negative_target_distance"; }
     return "unknown_error";
 }
 
-fn solve_rope(req: RopeSpec&) -> RopeState {
+inline fn solve_rope(req: RopeSpec&) -> RopeState {
     if req.segments <= 0 || req.seg_len <= 0 {
         return RopeState { ok: false, rc: 1, .. };
     }
